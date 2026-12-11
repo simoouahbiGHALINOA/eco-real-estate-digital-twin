@@ -1,0 +1,8 @@
+{
+  "algorithm": "aes-256-gcm",
+  "repository": "eco-real-estate-digital-twin",
+  "iv": "i1jlSI6VH5Qpk8z1",
+  "authTag": "PcIMpz7uWToXK-7Br8Qlmg",
+  "ciphertext": "I3D6PPkd4Jit8heinEgMCAt81DVvYFRKEReeGUaKCAOL-818-mKuzDM5lD4JTQ0klE3zPjWCKWbJf3u-CtROSP0io_A9HcbQo34J0HabXjzcMUsNMw16kjmIZr0HghQ_rr5aRB_xQoVtHh7kpYwbAxI4tKZ3Js-3x3P8JeeJN9vM20ZTNDGKKtobFMDGkr8Lsc-29Z1C4pad0Fnv41F1MwYpeRfAvWp_k3mRaMBXWUDxKk2mkmnE2gocu37m7mLlIVKcPHCf2uwb3fc1Pni5iQbOn-evxDb0K4qXZNpWRq05Db7mCM-eTjsevxuCuxqtI2uOVLjtvjrCoVclNotzLgQ_qwb1RRRt0CPnkSYoIEr9QBa6Ew8Qe7RmMwMOBOSYe24TEXolopEt3dejael0pVVgTNLIByj6FJDJfCl1KDhxsZLPIsKf5YlWsgyGoiwjB-Cy-u-cZq8mOUjyx9o7cK47ih_LTpqEK5pEOyzvaksXUrN5ByAT73hRtUlNQcsD0o3kHzHyv5V_EC_-kXcFCrQQEd8pnSoOpUpkZyOjib-tXddfuQAHFKRqJSU0Ba16AepYYjA7VC3fMfi5KakB8PwmINEbGsyguTZMsqxzR04rM-_OlOHMZ909-6pE58T7YwOwfdvly_tDIxjFEvS6BQ8F_FN5rsDdJXvKeSy1aYFp0MZ1T3wa_H2LL3M_ubu7j3nJR6jpyufpgdTXtKSH7wQMV3dEwVxG7HbkHZqADGLrzDDDSTDnyQaWvxguFJUVFL3TGoUnWeAArg",
+  "encryptedAt": "2026-12-11T10:39:01.473Z"
+}
