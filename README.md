@@ -75,13 +75,13 @@ for related projects and shared tooling.
 </div>
 
 <!-- ECO-SYS PROFILE START -->
-## 🏗️ 🔨 🪞 🧬 🧰 🧋 🦔 Real Estate Digital Twin
+## 🏗️ Real Estate Digital Twin
 
-**About:** JavaScript real-estate digital twin for occupancy, property state and maintenance scenarios.
+**About 🔨:** JavaScript real-estate digital twin for occupancy, property 🪞 state and maintenance scenarios. | ECO-SYS
 
-🔗 **Website:** [https://simoouahbighalinoa.github.io/eco-real-estate-digital-twin/](https://simoouahbighalinoa.github.io/eco-real-estate-digital-twin/)
+🧬 **Website:** [https://simoouahbighalinoa.github.io/eco-real-estate-digital-twin/](https://simoouahbighalinoa.github.io/eco-real-estate-digital-twin/)
 
-💻 **Contribute:** Developers, researchers, educators, and community members are invited to explore, share feedback, improve documentation, and propose practical changes through issues and pull requests.
+**Contribute 🧰:** Developers, researchers, educators, and community members are invited to explore, share feedback, improve documentation, and propose practical changes through issues and pull requests. 🧋
 
-✨ **Guiding values:** Open collaboration | clear documentation | reliable, useful software.
+🦔 **Guiding values:** Open collaboration | clear documentation | reliable, useful software.
 <!-- ECO-SYS PROFILE END -->
